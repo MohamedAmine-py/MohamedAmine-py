@@ -38,6 +38,7 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
   <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" /></a>
   <a href="https://www.djangoproject.com/"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" /></a>
   <a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" /></a>
+  <a href="https://dotnet.com/"><img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt="dotnet" /></a>
 </p>
 
 <p align="center">
