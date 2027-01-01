@@ -69,3 +69,14 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedAmine-py/MohamedAmine-py/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MohamedAmine-py/MohamedAmine-py/output/github-contribution-grid-snake.svg">
 </picture>
+
+<h2 align="center">⚡ Stats ⚡</h2>
+
+<p align="center">
+  <img height="195" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=MohamedAmine-py&theme=react" />
+  <img height="195" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MohamedAmine-py&show_icons=true&theme=react" />
+</p>
+
+<p align="center">
+  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAmine-py&layout=compact&theme=react" />
+</p>
