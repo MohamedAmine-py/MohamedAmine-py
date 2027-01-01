@@ -74,9 +74,9 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
 
 <p align="center">
   <img height="195" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=MohamedAmine-py&theme=react" />
-  <img height="195" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MohamedAmine-py&show_icons=true&theme=react" />
+  <img height="195" alt="GitHub Stats" src="./profile/stats.svg" />
 </p>
 
 <p align="center">
-  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAmine-py&layout=compact&theme=react" />
+  <img alt="Most Used Languages" src="./profile/top-langs.svg" />
 </p>
