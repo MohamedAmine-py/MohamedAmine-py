@@ -70,6 +70,8 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MohamedAmine-py/MohamedAmine-py/output/github-contribution-grid-snake.svg">
 </picture>
 
+<br>
+
 <h2 align="center">⚡ Stats ⚡</h2>
 
 <p align="center">
@@ -81,4 +83,10 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
   <img width="40%" alt="Most Used Languages" src="./profile/top-langs.svg" />
 </p>
 
+<br>
 
+<h2 align="center">Thanks for visiting! ✌️</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=550&lines=%3E+Let's+connect...;%3E+Open+to+collaboration...;%3E+Got+an+idea%3F+Let's+build+it...;%3E+See+you+in+the+next+commit!" alt="Let's connect and collaborate" />
+</p>
