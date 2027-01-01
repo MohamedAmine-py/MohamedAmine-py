@@ -81,6 +81,4 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
   <img width="40%" alt="Most Used Languages" src="./profile/top-langs.svg" />
 </p>
 
-<p align="center">
-  <img alt="Most Used Languages" src="./profile/top-langs.svg" />
-</p>
+
