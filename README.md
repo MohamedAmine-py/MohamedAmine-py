@@ -71,6 +71,7 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
 </picture>
 
 <br>
+<br>
 
 <h2 align="center">⚡ Stats ⚡</h2>
 
@@ -85,7 +86,7 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
 
 <br>
 
-<h2 align="center">Thanks for visiting! ✌️</h2>
+<h1 align="center">Thanks for visiting! ✌️</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=550&lines=%3E+Let's+connect...;%3E+Open+to+collaboration...;%3E+Got+an+idea%3F+Let's+build+it...;%3E+See+you+in+the+next+commit!" alt="Let's connect and collaborate" />
