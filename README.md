@@ -73,7 +73,7 @@ I'm currently focused on growing as a full-stack developer, strengthening my Dev
 <h2 align="center">⚡ Stats ⚡</h2>
 
 <p align="center">
-  <img width="50%" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=MohamedAmine-py&theme=react" />
+  <img width="50%" alt="GitHub Streak" src="./profile/streak.svg" />
   <img width="47%" alt="GitHub Stats" src="./profile/stats.svg" />
 </p>
 
