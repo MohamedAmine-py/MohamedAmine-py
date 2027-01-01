@@ -33,8 +33,7 @@ jobs:
       - name: Streak card
         run: curl -sSf "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&theme=react" -o profile/streak.svg
 
-      - name: Change font
-        run: sed -i "s/Segoe UI/Consolas/g" profile/*.svg
+
 
       - name: Commit cards
         run: |
